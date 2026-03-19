@@ -1,0 +1,9 @@
+PORT=5050
+MONGODB_URI=mongodb://nmurtadho1905_db_user:7p3Z3gFq89coM5fY@65.62.241.108:27017/fintrix?authSource=admin&ssl=true&directConnection=true
+JWT_SECRET=your_super_secret_jwt_key_change_this_in_production
+JWT_EXPIRE=30d
+GOOGLE_CLIENT_ID=843575576491-ibgb15moqc4ooblvb2e8gki5h2pfc6f9.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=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
+GOOGLE_CALLBACK_URL=http://localhost:5050/api/auth/google/callback
+CLIENT_URL=http://localhost:5173
+SESSION_SECRET=your_session_secret_key_here
